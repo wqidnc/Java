@@ -1,3 +1,4 @@
+package Basico;
 public class ConcatenarExtraño {
     public static void main(String[] args) {
         String a = "Java ";

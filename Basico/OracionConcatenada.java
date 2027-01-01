@@ -1,3 +1,4 @@
+package Basico;
 public class OracionConcatenada {
     public static void main(String[] args) {
         String Nombre = "David";
