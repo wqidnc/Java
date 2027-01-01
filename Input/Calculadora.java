@@ -35,7 +35,8 @@ public class Calculadora {
                 System.out.println("Ingresa el numero 2: ");
                 int num2Div = scanner.nextInt();
                 if (num1Div == 0 || num2Div == 0){
-                    System.out.println("No se puede dividir entre cero!");
+                    System.out.println("No se puede dividir entre cero");
+                    break;
                 }
                     int resultadoDiv = num1Div / num2Div;
                     System.out.println("La Division entre " + num1Div + " entre " + num2Div + " es " + resultadoDiv);
