@@ -1,3 +1,4 @@
+package Basico;
 public class Not {
     public static void main(String[] args) {
         int a = 50;

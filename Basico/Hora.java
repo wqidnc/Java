@@ -1,3 +1,4 @@
+package Basico;
 public class Hora {
     public static void main(String[] args) {
         int time = 20;

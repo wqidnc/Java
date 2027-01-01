@@ -1,3 +1,4 @@
+package Input;
 import java.util.Scanner;
 public class InputSuma {
     public static void main(String[] args) { 
